@@ -29,7 +29,7 @@ The following tools will be used/helpful for building the ADA mouth:
 ___
 ## Mouth Assembly
 
-In this section, we will assemble the mouth. This includes preparing the mouth for actuation and sensorization. 
+In this section we will assemble the mouth. This includes preparing the mouth for actuation and sensorization. 
 
 1. Remove the two screws that attach the angular metallic plate to the bottom of the lower mandible of the typodont.
 
@@ -42,3 +42,10 @@ In this section, we will assemble the mouth. This includes preparing the mouth f
 5. Unscrew the upper and lower mandibles of the typodont from the hinge joint. Place the mandibles inside one of the mouth covers. Then place the unused mouth cover over the used one so that the mandibles are now covered by two mouth covers. Re-attach the now covered mandibles to the hinge joint. Make sure that the upper mandible is above the lower mandible when re-attaching. If the original screws are not long enough, use the longer screws that came with the typodont. If it is difficult to line up the screw holes of the hinge, covers, and typodont manibles, one can thread a rigid piece of wire through a set of holes that need to be lined up. Once the holes are lined up, hold everything in place, remove the wire, and put in the screw. After inserting the screws, adjust the mouth covers as necessary to best cover the typodont.
 
 6. Cut a slit in the bottom mandible mouth covering so that the 3D printed plate (_mouth_joint.stl_) can protrude out of the covering. The slit should be large enough such that the printed plate's circular ring fully protrudes out from the covering.
+
+___
+## Circuitry Mount Assembly
+
+In this section we will mount the servo motor, sensing circuitry, and processor.
+
+1. Use a soldering iron to gently push M2 screw inserts into each of the 16 holes on the back of the circuitry mount (_mouth_circuitry_mount.stl_).
