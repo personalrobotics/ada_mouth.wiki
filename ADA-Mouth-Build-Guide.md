@@ -48,4 +48,14 @@ ___
 
 In this section we will mount the servo motor, sensing circuitry, and processor.
 
-1. Use a soldering iron to gently push M2 screw inserts into each of the 16 holes on the back of the circuitry mount (_mouth_circuitry_mount.stl_).
+1. Orient the servo motor  (do not attach the servo arm yet) so that its wires are close to the **square** hole in the circuitry mount (_mouth_circuitry_mount.stl_). Thread the motor's wires through this hole and then place the servo motor inside of the circuitry mount. 
+
+2. Slip four M3 hex nuts into the inlets below the servo motor's mounting holes. Use four M3 screws to mount the motor in place.
+
+3. Orient the mounted motor towards yourself such that you are facing the motor's pinion gear. From this perspective, note the direction in which the servo wires protrude from the mount. Mount the servo arm onto the pinion perpendicular to this direction such that the arm protrudes away from the mount.  Use the screw provided with the servo motor to secure the arm to the motor.
+
+4. Orient the Arduino Uno such that its USB port is close to the servo motor wires. Slip M2 hex nuts into the inlets near its mounting holes, and use four M2 screws to mount it in place.
+
+5. 
+
+10. Use a soldering iron to gently push M2 screw inserts into each of the 16 holes on the back of the circuitry mount (_mouth_circuitry_mount.stl_).
