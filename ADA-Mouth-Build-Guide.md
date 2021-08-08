@@ -12,3 +12,15 @@ The bill of materials describes the necessary materials for building the ADA Mou
 **3D Printed Parts**
 
 All of the parts that must be printed are provided as .stl files [here](https://github.com/personalrobotics/ada_mouth/tree/master/mouth_hw/STL). Each file should be printed once. 
+
+**Tools**
+
+The following tools will be used/helpful for building the ADA mouth:
+1. Soldering Iron
+2. Tweezers
+3. Wire Cutter / Stripper
+4. Phillips / Flat Head Screw Driver
+5. Allen Keys (for M5 Screw)
+6. Exacto Knife
+7. Sharpie / Marker
+8. Hot Glue Gun (optional)
