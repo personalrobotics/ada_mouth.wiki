@@ -21,6 +21,7 @@ The following tools will be used/helpful for building the ADA mouth:
 3. Wire Cutter / Stripper
 4. Phillips / Flat Head Screw Driver
 5. Allen Keys (for M5 Screw)
-6. Exacto Knife
-7. Sharpie / Marker
-8. Hot Glue Gun (optional)
+6. Scissors
+7. Exacto Knife
+8. Sharpie / Marker
+9. Hot Glue Gun (optional)
