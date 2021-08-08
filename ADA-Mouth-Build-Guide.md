@@ -25,3 +25,12 @@ The following tools will be used/helpful for building the ADA mouth:
 7. Exacto Knife
 8. Sharpie / Marker
 9. Hot Glue Gun (optional)
+
+___
+## Mouth Assembly
+
+In this section, we will assemble the mouth. This includes preparing the mouth for actuation and sensorization. 
+
+1. Remove the two screws that attach the angular metallic plate to the bottom of the lower mandible of the typodont.
+
+2. Replace the metallic plate with the 3D printed plate (_mouth_joint.stl_).
