@@ -149,22 +149,31 @@ In this section we will mount strain gauges to the top, bottom, and sides of the
 
 3. Carefully remove the foam from four of the foam brushes.
 
-4. Carefully insert each strain gauge into a piece of foam through the existing opening.
+4. Carefully insert each strain gauge into a piece of foam through the existing opening.    
+[[/images/pole_mounted.png|width=300px]]    
+_The strain gauge is inserted into the foam._
 
-5. For each piece of foam, put a sandwich of two pieces of velcro on the outer surface such that one piece of velcro's adhesive is attached to the foam and the other's adhesive faces outwards unattached. Take two of these foams and place each one inside of a tiny bag such that the unused adhesive side attaches to the inside of the bag. These two pieces of foam will serve as the top and bottom sensors of the mouth. The other two will serve as the side sensors of the mouth. Remove any labels or stickers from the tiny bags and then place another piece of velcro on the outer surface such that they are compatible with the velcro already on the top and bottom of the mouth cavity. Seal the zip-lock on the bags as much as possible.
+5. For each piece of foam, put a sandwich of two pieces of velcro on the outer surface such that one piece of velcro's adhesive is attached to the foam and the other's adhesive faces outwards unattached. Take two of these foams and place each one inside of a tiny bag such that the unused adhesive side attaches to the inside of the bag. These two pieces of foam will serve as the top and bottom sensors of the mouth. The other two will serve as the side sensors of the mouth. Remove any labels or stickers from the tiny bags and then place another piece of velcro on the outer surface such that they are compatible with the velcro already on the top and bottom of the mouth cavity. Seal the zip-lock on the bags as much as possible.    
+[[/images/strain_gauge_bag.png|width=300px]]    
+_A zipped bag covers the foam-encased strain gauge._  
 
 6. For each pair of strain gauge wires, loosely twist their ends together. This will help us later identify which wires form a pair before re-soldering them into the strain gauge boards.
 
-7. Feed the strain gauge wires for the top and bottom strain gauge sensors through the back of the mouth covering back towards the strain gauge boards. Gently pull the wire through until the bagged foam is in place at the top/bottom of the mouth cavity. Press them against the pieces of velcro inside of the mouth cavity to secure them in place.
+7. Feed the strain gauge wires for the top and bottom strain gauge sensors through the back of the mouth covering back towards the strain gauge boards. Gently pull the wire through until the bagged foam is in place at the top/bottom of the mouth cavity. Press them against the pieces of velcro inside of the mouth cavity to secure them in place.    
+[[/images/top_bottom_strain_gauge.png|width=300px]]    
+_The two bagged strain gauges have been secured to the top and bottom of the mouth cavity._
 
-8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers and out the back of the mouth covering. Orient the foam such that the unused velcro adhesive will press against the inside of the **outer mouth covering**. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.
+8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers and out the back of the mouth covering. Orient the foam such that the unused velcro adhesive will press against the inside of the **outer mouth covering**. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.    
+[[/images/side_strain_gauge.png|width=300px]]    
+_With the outer covering partially rolled back, the side strain gauges are inserted._  
 
 9. For each pair of strain gauge wires, untwist them and trim off any excess wire before re-soldering them into a pair of holes on one of the strain gauge boards. Note that strain gauges are essentially resistors so they do not have a polarity. 
 * The left mouth sensor wires should go in the 2nd lowest strain gauge board.
 * The right mouth sensor wires should go in the lowest strain gauge board.
 * The top mouth sensor wires should go in the highest strain gauge board.
-* The bottom mouth sensor wires should go in the 2nd highest strain gauge board.
-
+* The bottom mouth sensor wires should go in the 2nd highest strain gauge board.    
+[[/images/resolder_strain_gauge.png|width=300px]]    
+_Strain gauge wires come out of the back of the mouth coverings and into the strain gauge boards._
 ___
 ## Software Setup
 
