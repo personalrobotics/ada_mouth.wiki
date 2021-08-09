@@ -160,7 +160,7 @@ In this section we will test the strain gauge sensors and command the mouth to m
 `rosrun ada_mouth mouth_serial.py`
 
 3. In a separate terminal, use the following command to view the sensor gauge values:    
-`rostopic echo /mouth_contact'
+`rostopic echo /mouth_contact`
 
 4. The sensor gauge values should change if you press on the pieces of foam that encase the sensors. Also, you can adjust the baseline values of the strain gauges by twisting the blue potentiometer on the strain gauge boards with a flat head screw driver if desired.
 
