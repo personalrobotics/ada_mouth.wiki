@@ -152,7 +152,7 @@ In this section we will mount strain gauges to the top, bottom, and sides of the
 3. Carefully remove the foam from four of the foam brushes.
 
 4. Carefully insert each strain gauge into a piece of foam through the existing opening.    
-[[/images/pole_mounted.png|width=300px]]    
+[[/images/strain_gauge_foam.png|width=300px]]    
 _The strain gauge is inserted into the foam._
 
 5. For each piece of foam, put a sandwich of two pieces of velcro on the outer surface such that one piece of velcro's adhesive is attached to the foam and the other's adhesive faces outwards unattached. Take two of these foams and place each one inside of a tiny bag such that the unused adhesive side attaches to the inside of the bag. These two pieces of foam will serve as the top and bottom sensors of the mouth. The other two will serve as the side sensors of the mouth. Remove any labels or stickers from the tiny bags and then place another piece of velcro on the outer surface such that they are compatible with the velcro already on the top and bottom of the mouth cavity. Seal the zip-lock on the bags as much as possible.    
