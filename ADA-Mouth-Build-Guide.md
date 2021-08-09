@@ -141,8 +141,7 @@ In this section we will setup the Arduino programming environment and install _a
 
 1. If not already installed, [install ROS](http://wiki.ros.org/ROS/Installation) onto your laptop/desktop.
 
-2. [Setup a ROS workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment), and clone the _ada_mouth_ repo into its _src_ directory: 
-
+2. [Setup a ROS workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment), and clone the _ada_mouth_ repo into its _src_ directory:    
 `git clone https://github.com/personalrobotics/ada_mouth`
 
 1. If your computer is not already setup to program the Arduino Uno, follow this [guide](https://www.arduino.cc/en/Guide/ArduinoUno).
