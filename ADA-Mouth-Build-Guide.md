@@ -33,7 +33,8 @@ In this section we will assemble the mouth. This includes preparing the mouth fo
 
 1. Remove the two screws that attach the angular metallic plate to the bottom of the lower mandible of the typodont.
 
-2. Replace the metallic plate with the 3D printed plate (_mouth_joint.stl_) and use the original screws to mount it in place.
+2. Replace the metallic plate with the 3D printed plate (_mouth_joint.stl_) and use the original screws to mount it in place.    
+[[/images/bottom_mandible_joint.HEIC]]
 
 3. Make a horizontal slit of approximately 1 inch length in the center of the back of both mouth covers. This slit will eventually be used to allow sensor wires to pass into the mouth (more details in later steps).
 
