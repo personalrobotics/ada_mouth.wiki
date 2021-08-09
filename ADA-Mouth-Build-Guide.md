@@ -1,6 +1,7 @@
 This wiki provides instructions for building the ADA Mouth. For each section, we recommend reading through each of the section's steps before attempting it.
 
-___
+You can see the mouth in action [here](https://www.youtube.com/watch?v=ZxVxqeChxVc) and [here](https://www.youtube.com/watch?v=1Y0yb5UmyZ8).
+__
 ## Prerequisites
 
 In this section, we will provide resources for obtaining the parts necessary to build the ADA Mouth.
