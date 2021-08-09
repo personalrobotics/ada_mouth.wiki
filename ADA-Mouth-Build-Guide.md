@@ -43,13 +43,15 @@ _A horizontal slit will later allow wires to pass through the mouth._
 
 4. Place a roughly 3/4" by 1" patch of velcro on both the floor and roof of the inner mouth.    
 [[/images/cavity_velcro.png|width=300px]]    
-_A patch of velcro placed on floor of the mouth._
+_A patch of velcro placed on the floor of the mouth._
 
 5. Unscrew the upper and lower mandibles of the typodont from the hinge joint. Place the mandibles inside one of the mouth covers. Then place the unused mouth cover over the used one so that the mandibles are now covered by two mouth covers. Re-attach the now covered mandibles to the hinge joint. Make sure that the upper mandible is above the lower mandible when re-attaching. If the original screws are not long enough, use the longer screws that came with the typodont. If it is difficult to line up the screw holes of the hinge, covers, and typodont manibles, one can thread a rigid piece of wire through a set of holes that need to be lined up. Once the holes are lined up, hold everything in place, remove the wire, and put in the screw. After inserting the screws, adjust the mouth covers as necessary to best cover the typodont.    
 [[/images/mouth_covers.png|width=300px]]    
 _Both mouth covers have been placed over the typodont. Ignore the dark spot in the cheek for now._
 
-6. Cut a slit in the bottom mandible mouth covering so that the 3D printed plate (_mouth_joint.stl_) can protrude out of the covering. The slit should be large enough such that the printed plate's circular ring fully protrudes out from the covering.
+6. Cut a slit in the bottom mandible mouth covering so that the 3D printed plate (_mouth_joint.stl_) can protrude out of the covering. The slit should be large enough such that the printed plate's circular ring fully protrudes out from the covering.    
+[[/images/mandible_joint_slit.png|width=300px]]    
+_Slits in the bottom of the mouth coverings allow the printed plate to protrude out._ 
 
 ___
 ## Circuitry Mount Assembly
@@ -60,9 +62,13 @@ In this section we will mount the servo motor, sensing circuitry, and processor.
 
 2. Slip four M3 hex nuts into the inlets below the servo motor's mounting holes. Use four M3 screws to mount the motor in place.
 
-3. Orient the mounted motor towards yourself such that you are facing the motor's pinion gear. From this perspective, note the direction in which the servo wires protrude from the mount. Mount the servo arm onto the pinion perpendicular to this direction such that the arm protrudes away from the mount.  Use the screw provided with the servo motor to secure the arm to the motor.
+3. Orient the mounted motor towards yourself such that you are facing the motor's pinion gear. From this perspective, note the direction in which the servo wires protrude from the mount. Mount the servo arm onto the pinion perpendicular to this direction such that the arm protrudes away from the mount.  Use the screw provided with the servo motor to secure the arm to the motor.    
+[[/images/servo_arm.png|width=300px]]    
+_The servo motor is mounted._
 
-4. Orient the Arduino Uno such that its USB port is close to the servo motor wires. Slip M2 hex nuts into the inlets near its mounting holes, and use four 14mm M2 screws to mount it in place.
+4. Orient the Arduino Uno such that its USB port is close to the servo motor wires. Slip M2 hex nuts into the inlets near its mounting holes, and use four 14mm M2 screws to mount it in place.    
+[[/images/arduinio_mounted.png|width=300px]]    
+_The arduino is mounted._
 
 5. Use a soldering iron to gently push an M2 screw insert into each of the 16 holes on the back of the circuitry mount.
 
@@ -70,7 +76,9 @@ In this section we will mount the servo motor, sensing circuitry, and processor.
 
 7. Orient the strain gauge PCB such that its right angle male headers are close to the Arduino. Align the board with a set of screw inserts (which were inserted in step 5), and then twist in the screws to secure the board to the circuitry mount.
 
-8. Repeat the previous two steps for the three remaining strain gauge PCBs.
+8. Repeat the previous two steps for the three remaining strain gauge PCBs.    
+[[/images/strain_gauge_mounted.png|width=300px]]
+_The four strain gauges are mounted._ 
 
 ___
 ## Power and Signal Wiring
