@@ -54,8 +54,12 @@ In this section we will mount the servo motor, sensing circuitry, and processor.
 
 3. Orient the mounted motor towards yourself such that you are facing the motor's pinion gear. From this perspective, note the direction in which the servo wires protrude from the mount. Mount the servo arm onto the pinion perpendicular to this direction such that the arm protrudes away from the mount.  Use the screw provided with the servo motor to secure the arm to the motor.
 
-4. Orient the Arduino Uno such that its USB port is close to the servo motor wires. Slip M2 hex nuts into the inlets near its mounting holes, and use four M2 screws to mount it in place.
+4. Orient the Arduino Uno such that its USB port is close to the servo motor wires. Slip M2 hex nuts into the inlets near its mounting holes, and use four 14mm M2 screws to mount it in place.
 
-5. 
+5. Use a soldering iron to gently push an M2 screw insert into each of the 16 holes on the back of the circuitry mount.
 
-10. Use a soldering iron to gently push M2 screw inserts into each of the 16 holes on the back of the circuitry mount (_mouth_circuitry_mount.stl_).
+6. Place four 10mm M2 screws through one of the strain gauge PCB's mounting holes, and slip two M2 hex nuts onto each screw. The bottom of the bottom hex nut should be approximately 6mm away from the end of the screw. 
+
+7. Orient the strain gauge PCB such that its right angle male headers are close to the Arduino. Align the board with a set of screw inserts (which were inserted in step 5), and then twist in the screws to secure the board to the circuitry mount.
+
+8. Repeat the previous two steps for the three remaining strain gauge PCBs.
