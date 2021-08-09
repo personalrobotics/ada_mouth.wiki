@@ -88,7 +88,7 @@ In this section we will build a connector for power input to the motor and conne
 1. Take two (preferably black or brown) male-to-female jumper cables and cut off each of the female ends. Splice both of these jumper wires to the exposed black wire of the _female_to_wire_lead_barrel_connector_. If the barrel connector's exposed wires are pre-tinned, it can be useful to cut the pre-tinned portion off before splicing. Use 1/8" heatshrink. If you are unfamiliar with the process of wire splicing, watch this [video](https://youtu.be/r7GlDBge_WU?t=321).
 
 2. Take a (preferably red) male-to-female jumper cable and cut off the female end. Splice this jumper cable to the exposed red wire of the barrel connector. Use 1/8" heatshrink.    
-[[/images/barrel_connector.png|width=300px]]    
+[[/images/barell_connector.png|width=300px]]    
 _The spliced barrel connector._
 
 3. Using the spliced male ends, connect the black wire of the barrel connector to the brown wire of the servo AND to one of the GND pins of the Arduino UNO. Connect the red wire of barrel connector to the red wire of the servo. Use a (preferably orange) male-to-male jumper cable to connect the orange wire of the servo to **Pin 9** on the Arduino Uno. 
@@ -104,7 +104,7 @@ _Black wires go to GND. Red wires go to VCC. Blue wires connect to the boards' o
 6. Here we are interested in the middle pin of the strain gauges' right angle male header (also labeled 'VCC' on the bottom of the board). For each strain gauge board, connect this pin to one of the female ends of the (preferably red) cable create in step 4. Connect the male end of this cable to the 5V pin of the Arduino Uno.
 
 7. Here we are interested in the pin of the strain gauges' right angle male header that is farthest away from the capacitor mentioned in step 6 (also labeled 'Out' on the bottom of the board). For the strain gauge board closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A0** pin. For the stain gauge board 2nd closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A1** pin. Then 3rd closest's pin should be connected to **A2**, and 4th closest's pin should be connected to **A3**.    
-[[/images/arduinio_wiring.png|width=300px]]    
+[[/images/arduino_wiring.png|width=480px]]    
 _Blue wires go to A0-A3. Black wires from the strain gauge boards and servo go to GND. Red wire from the strain gauges goes to 5V. Orange wire from the servo goes to pin 9._ 
 
 8. After double checking that all of the wires are going to the correct pins, you can (optionally) use hot glue to reinforce any of the jumper wire connections. 
@@ -115,20 +115,29 @@ In this section we will couple the lower mandible of the typodont to the servo m
 
 1. Attach the typodont mounting pole to the edge of a table or other rigid surface using the clamp at the base. Orient the pole so that it points towards the ceiling. 
 
-2. Orient the circuitry mount so that the motor is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.
+2. Orient the circuitry mount so that the motor is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.    
+[[/images/circuitry_mount_pole.png|width=300px]]    
+_The circuitry mount has been slipped onto the pole._ 
 
 3. Slip a M3 hex nut into the inlet near the top of the circuitry mount's pole hole. Insert an M3 screw to secure the circuitry mount to the pole. **The top of the circuitry mount's pole hole should be approximately 11.15cm from the top of the pole.**
 
-4. Slip a M3 hex nut into the inlet near the bottom of the circuitry mount's pole hole. Insert an M3 screw to further secure the circuitry mount to the pole.
+4. Slip a M3 hex nut into the inlet near the bottom of the circuitry mount's pole hole. Insert an M3 screw to further secure the circuitry mount to the pole.    
+[[/images/pole_mounted.png|width=300px]]    
+_Screws pressing against the pole secure the circuitry mount in place._ 
 
-5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws the mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.
+5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws that mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.    
+[[/images/typodont_mounted_pole.png|width=300px]]    
+_The typodont is mounted on the pole._
 
 6. Optionally, use a sharpie/marker to mark the pole at the points where it comes out of the top and bottom of the circuitry mount's pole hole, and at the points where it comes out of the top and bottom of the typodont's pole mount hole. This is useful in case you ever have to remount the circuitry mount and/or typodont.
 
-7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.
+7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.    
+[[/images/servo_extension.png|width=300px]]    
+_The 3D printed link is mounted to the end of the servo arm._  
 
-8. Connect the other end of the 3D printed link with the 3D printed plate protruding out of the bottom of the bottom typodont mandible by lining up their holes and pushing a dowel pin through.
-
+8. Connect the other end of the 3D printed link with the 3D printed plate protruding out of the bottom of the bottom typodont mandible by lining up their holes and pushing a dowel pin through.    
+[[/images/passive_joint.png|width=300px]]    
+_The lower mandible is now coupled to the servo through a passive joint._  
 ___
 ## Mouth Sensorization
 
@@ -140,22 +149,31 @@ In this section we will mount strain gauges to the top, bottom, and sides of the
 
 3. Carefully remove the foam from four of the foam brushes.
 
-4. Carefully insert each strain gauge into a piece of foam through the existing opening.
+4. Carefully insert each strain gauge into a piece of foam through the existing opening.    
+[[/images/pole_mounted.png|width=300px]]    
+_The strain gauge is inserted into the foam._
 
-5. For each piece of foam, put a sandwich of two pieces of velcro on the outer surface such that one piece of velcro's adhesive is attached to the foam and the other's adhesive faces outwards unattached. Take two of these foams and place each one inside of a tiny bag such that the unused adhesive side attaches to the inside of the bag. These two pieces of foam will serve as the top and bottom sensors of the mouth. The other two will serve as the side sensors of the mouth. Remove any labels or stickers from the tiny bags and then place another piece of velcro on the outer surface such that they are compatible with the velcro already on the top and bottom of the mouth cavity. Seal the zip-lock on the bags as much as possible.
+5. For each piece of foam, put a sandwich of two pieces of velcro on the outer surface such that one piece of velcro's adhesive is attached to the foam and the other's adhesive faces outwards unattached. Take two of these foams and place each one inside of a tiny bag such that the unused adhesive side attaches to the inside of the bag. These two pieces of foam will serve as the top and bottom sensors of the mouth. The other two will serve as the side sensors of the mouth. Remove any labels or stickers from the tiny bags and then place another piece of velcro on the outer surface such that they are compatible with the velcro already on the top and bottom of the mouth cavity. Seal the zip-lock on the bags as much as possible.    
+[[/images/strain_gauge_bag.png|width=300px]]    
+_A zipped bag covers the foam-encased strain gauge._  
 
 6. For each pair of strain gauge wires, loosely twist their ends together. This will help us later identify which wires form a pair before re-soldering them into the strain gauge boards.
 
-7. Feed the strain gauge wires for the top and bottom strain gauge sensors through the back of the mouth covering back towards the strain gauge boards. Gently pull the wire through until the bagged foam is in place at the top/bottom of the mouth cavity. Press them against the pieces of velcro inside of the mouth cavity to secure them in place.
+7. Feed the strain gauge wires for the top and bottom strain gauge sensors through the back of the mouth covering back towards the strain gauge boards. Gently pull the wire through until the bagged foam is in place at the top/bottom of the mouth cavity. Press them against the pieces of velcro inside of the mouth cavity to secure them in place.    
+[[/images/top_bottom_strain_gauge.png|width=300px]]    
+_The two bagged strain gauges have been secured to the top and bottom of the mouth cavity._
 
-8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers and out the back of the mouth covering. Orient the foam such that the unused velcro adhesive will press against the inside of the **outer mouth covering**. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.
+8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers and out the back of the mouth covering. Orient the foam such that the unused velcro adhesive will press against the inside of the **outer mouth covering**. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.    
+[[/images/side_strain_gauge.png|width=300px]]    
+_With the outer covering partially rolled back, the side strain gauges are inserted._  
 
 9. For each pair of strain gauge wires, untwist them and trim off any excess wire before re-soldering them into a pair of holes on one of the strain gauge boards. Note that strain gauges are essentially resistors so they do not have a polarity. 
 * The left mouth sensor wires should go in the 2nd lowest strain gauge board.
 * The right mouth sensor wires should go in the lowest strain gauge board.
 * The top mouth sensor wires should go in the highest strain gauge board.
-* The bottom mouth sensor wires should go in the 2nd highest strain gauge board.
-
+* The bottom mouth sensor wires should go in the 2nd highest strain gauge board.    
+[[/images/resolder_stain_gauge.png|width=300px]]    
+_Strain gauge wires come out of the back of the mouth coverings and into the strain gauge boards._
 ___
 ## Software Setup
 
@@ -176,7 +194,9 @@ ___
 ## Mouth Testing
 In this section we will test the strain gauge sensors and command the mouth to move.
 
-1. Optionally, we can first mount the **ADA Mouth** to the wheel chair. First mount the 3D printed base (_mouth_base_mount_.stl) to the adjustable attachment located near the headrest of the wheelchair. Then detach the mouth's mounting pole clamp from the table and re-clamp it to the 3D printed base. Adjust the joints of the wheelchair's adjustable attachment and the mounting pole to orient the mouth as desired.
+1. Optionally, we can first mount the **ADA Mouth** to the wheelchair. First mount the 3D printed base (_mouth_base_mount_.stl) to the adjustable attachment located near the headrest of the wheelchair. Then detach the mouth's mounting pole clamp from the table and re-clamp it to the 3D printed base. Adjust the joints of the wheelchair's adjustable attachment and the mounting pole to orient the mouth as desired.    
+[[/images/base_mount.png|width=300px]]      
+_The 3D printed base mount connected to the wheelchair attachment._
 
 2. Plug the 12V power adapter into wall power. Then plug the other end into the female barrel connector to provide power to the servo motor.
 
