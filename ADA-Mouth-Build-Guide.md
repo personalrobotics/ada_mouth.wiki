@@ -172,7 +172,7 @@ _With the outer covering partially rolled back, the side strain gauges are inser
 * The right mouth sensor wires should go in the lowest strain gauge board.
 * The top mouth sensor wires should go in the highest strain gauge board.
 * The bottom mouth sensor wires should go in the 2nd highest strain gauge board.    
-[[/images/resolder_strain_gauge.png|width=300px]]    
+[[/images/resolder_stain_gauge.png|width=300px]]    
 _Strain gauge wires come out of the back of the mouth coverings and into the strain gauge boards._
 ___
 ## Software Setup
@@ -194,7 +194,9 @@ ___
 ## Mouth Testing
 In this section we will test the strain gauge sensors and command the mouth to move.
 
-1. Optionally, we can first mount the **ADA Mouth** to the wheel chair. First mount the 3D printed base (_mouth_base_mount_.stl) to the adjustable attachment located near the headrest of the wheelchair. Then detach the mouth's mounting pole clamp from the table and re-clamp it to the 3D printed base. Adjust the joints of the wheelchair's adjustable attachment and the mounting pole to orient the mouth as desired.
+1. Optionally, we can first mount the **ADA Mouth** to the wheelchair. First mount the 3D printed base (_mouth_base_mount_.stl) to the adjustable attachment located near the headrest of the wheelchair. Then detach the mouth's mounting pole clamp from the table and re-clamp it to the 3D printed base. Adjust the joints of the wheelchair's adjustable attachment and the mounting pole to orient the mouth as desired.    
+[[/images/base_mount.png|width=300px]]      
+_The 3D printed base mount connected to the wheelchair attachment._
 
 2. Plug the 12V power adapter into wall power. Then plug the other end into the female barrel connector to provide power to the servo motor.
 
