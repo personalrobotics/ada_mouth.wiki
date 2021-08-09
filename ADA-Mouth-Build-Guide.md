@@ -70,6 +70,12 @@ ___
 In this section we will build a connector for power input to the motor and connect the strain gauge PCBs and motor to the Arudino Uno.
 
 1. Take two (preferably black or brown) male-to-female jumper cables and cut off each of the female ends. Splice both of these jumper wires to the exposed black wire of the _female_to_wire_lead_barrel_connector_. If the barrel connector's exposed wires are pre-tinned, it can be useful to cut the pre-tinned portion off before splicing. Use 1/8" heatshrink. If you are unfamiliar with the process of wire splicing, watch this [video](https://youtu.be/r7GlDBge_WU?t=321).
+
+2. Take a (preferably red) male-to-female jumper cable and cut off the female end. Splice this jumper cable to the exposed red wire of the barrel connector.
+
+3. Take four (preferably red) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the 5V pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
+
+4. Take four (preferably black or brown) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the GND pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
 ___
 ## Mouth Actuation
 
