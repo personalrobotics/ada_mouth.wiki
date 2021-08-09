@@ -87,7 +87,9 @@ In this section we will build a connector for power input to the motor and conne
 
 1. Take two (preferably black or brown) male-to-female jumper cables and cut off each of the female ends. Splice both of these jumper wires to the exposed black wire of the _female_to_wire_lead_barrel_connector_. If the barrel connector's exposed wires are pre-tinned, it can be useful to cut the pre-tinned portion off before splicing. Use 1/8" heatshrink. If you are unfamiliar with the process of wire splicing, watch this [video](https://youtu.be/r7GlDBge_WU?t=321).
 
-2. Take a (preferably red) male-to-female jumper cable and cut off the female end. Splice this jumper cable to the exposed red wire of the barrel connector. Use 1/8" heatshrink.
+2. Take a (preferably red) male-to-female jumper cable and cut off the female end. Splice this jumper cable to the exposed red wire of the barrel connector. Use 1/8" heatshrink.    
+[[/images/barrel_connector.png|width=300px]]    
+_The spliced barrel connector._
 
 3. Using the spliced male ends, connect the black wire of the barrel connector to the brown wire of the servo AND to one of the GND pins of the Arduino UNO. Connect the red wire of barrel connector to the red wire of the servo. Use a (preferably orange) male-to-male jumper cable to connect the orange wire of the servo to **Pin 9** on the Arduino Uno. 
 
@@ -95,11 +97,15 @@ In this section we will build a connector for power input to the motor and conne
 
 5. Take four (preferably black or brown) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Use 1/8" heatshrink. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the GND pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
 
-6. Note the right angle male header and the large, mostly-silver capacitor (it might say something like 'CK 220 10V' on top) on the strain gauge board. We are interested in the male header pin that is the closest to this capacitor (alternatively, the pins are labelled below the board and we are interested in the one that is labeled 'GND'). For each strain gauge board, connect this pin to one of the female ends of the (preferably black or brown) cable created in step 5. Connect the male end of this cable to one of the GND pins of the Arduino Uno.
+6. Note the right angle male header and the large, mostly-silver capacitor (it might say something like 'CK 220 10V' on top) on the strain gauge board. We are interested in the male header pin that is the closest to this capacitor (alternatively, the pins are labelled below the board and we are interested in the one that is labeled 'GND'). For each strain gauge board, connect this pin to one of the female ends of the (preferably black or brown) cable created in step 5. Connect the male end of this cable to one of the GND pins of the Arduino Uno.    
+[[/images/strain_gauge_wires.png|width=300px]]     
+_Black wires go to GND. Red wires go to VCC. Blue wires connect to the boards' outputs._
 
 6. Here we are interested in the middle pin of the strain gauges' right angle male header (also labeled 'VCC' on the bottom of the board). For each strain gauge board, connect this pin to one of the female ends of the (preferably red) cable create in step 4. Connect the male end of this cable to the 5V pin of the Arduino Uno.
 
-7. Here we are interested in the pin of the strain gauges' right angle male header that is farthest away from the capacitor mentioned in step 6 (also labeled 'Out' on the bottom of the board). For the strain gauge board closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A0** pin. For the stain gauge board 2nd closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A1** pin. Then 3rd closest's pin should be connected to **A2**, and 4th closest's pin should be connected to **A3**.
+7. Here we are interested in the pin of the strain gauges' right angle male header that is farthest away from the capacitor mentioned in step 6 (also labeled 'Out' on the bottom of the board). For the strain gauge board closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A0** pin. For the stain gauge board 2nd closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A1** pin. Then 3rd closest's pin should be connected to **A2**, and 4th closest's pin should be connected to **A3**.    
+[[/images/arduinio_wiring.png|width=300px]]    
+_Blue wires go to A0-A3. Black wires from the strain gauge boards and servo go to GND. Red wire from the strain gauges goes to 5V. Orange wire from the servo goes to pin 9._ 
 
 8. After double checking that all of the wires are going to the correct pins, you can (optionally) use hot glue to reinforce any of the jumper wire connections. 
 ___
