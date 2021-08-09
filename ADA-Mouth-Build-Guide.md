@@ -127,7 +127,7 @@ _The circuitry mount has been slipped onto the pole._
 [[/images/pole_mounted.png|width=300px]]    
 _Screws pressing against the pole secure the circuitry mount in place._ 
 
-5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws that mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.    
+5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws that mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. **The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.**    
 [[/images/typodont_mounted_pole.png|width=300px]]    
 _The typodont is mounted on the pole._
 
