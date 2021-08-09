@@ -144,6 +144,8 @@ In this section we will setup the Arduino programming environment and install _a
 2. [Setup a ROS workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment), and clone the _ada_mouth_ repo into its _src_ directory:    
 `git clone https://github.com/personalrobotics/ada_mouth`
 
-1. If your computer is not already setup to program the Arduino Uno, follow this [guide](https://www.arduino.cc/en/Guide/ArduinoUno).
+3. Navigate to the root directory of your ROS workspace and compile using `catkin_make`.
 
-2. Upload the [_fw/mouth_ctrl.ino_](https://github.com/personalrobotics/ada_mouth/blob/master/fw/mouth_ctrl.ino) firmware to the Arduino Uno. 
+4. If your computer is not already setup to program the Arduino Uno, follow this [guide](https://www.arduino.cc/en/Guide/ArduinoUno).
+
+5. Upload the [_fw/mouth_ctrl.ino_](https://github.com/personalrobotics/ada_mouth/blob/master/fw/mouth_ctrl.ino) firmware to the Arduino Uno. 
