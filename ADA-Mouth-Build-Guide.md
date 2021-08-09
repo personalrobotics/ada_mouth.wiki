@@ -63,3 +63,5 @@ In this section we will mount the servo motor, sensing circuitry, and processor.
 7. Orient the strain gauge PCB such that its right angle male headers are close to the Arduino. Align the board with a set of screw inserts (which were inserted in step 5), and then twist in the screws to secure the board to the circuitry mount.
 
 8. Repeat the previous two steps for the three remaining strain gauge PCBs.
+
+[here](https://youtu.be/r7GlDBge_WU?t=321)
