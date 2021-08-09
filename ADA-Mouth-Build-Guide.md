@@ -136,7 +136,7 @@ _The typodont is mounted on the pole._
 _The 3D printed link is mounted to the end of the servo arm._  
 
 8. Connect the other end of the 3D printed link with the 3D printed plate protruding out of the bottom of the bottom typodont mandible by lining up their holes and pushing a dowel pin through.    
-[[/images/passive_joint.png|width=300px]]
+[[/images/passive_joint.png|width=300px]]    
 _The lower mandible is now coupled to the servo through a passive joint._  
 ___
 ## Mouth Sensorization
