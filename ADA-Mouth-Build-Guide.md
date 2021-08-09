@@ -141,4 +141,4 @@ In this section we will setup the Arduino programming environment and install _a
 
 1. If your computer is not already setup to program the Arduino Uno, follow this [guide](https://www.arduino.cc/en/Guide/ArduinoUno).
 
-2. 
+2. Upload the (fw/_mouth_ctrl.ino_)[https://github.com/personalrobotics/ada_mouth/blob/master/fw/mouth_ctrl.ino] firmware to the Arduino Uno. 
