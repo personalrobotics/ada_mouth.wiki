@@ -210,4 +210,6 @@ _The 3D printed base mount connected to the wheelchair attachment._
 
 6. The _mouth_client.py_ script sends a position command to the mouth. It can be run using the following terminal command:    
 `rosrun ada_mouth mouth_client.py`    
-You can adjust the command that is sent to the mouth by changing the _CMD_TARGET_ variable near the top of the script.
+You can adjust the command that is sent to the mouth by changing the _CMD_TARGET_ variable near the top of the script.    
+[[/images/mouth_mounted.png|width=480px]]    
+_The mouth mounted to the wheelchair._  
