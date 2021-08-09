@@ -149,3 +149,12 @@ In this section we will setup the Arduino programming environment and install _a
 4. If your computer is not already setup to program the Arduino Uno, follow this [guide](https://www.arduino.cc/en/Guide/ArduinoUno).
 
 5. Upload the [_fw/mouth_ctrl.ino_](https://github.com/personalrobotics/ada_mouth/blob/master/fw/mouth_ctrl.ino) firmware to the Arduino Uno. 
+
+___
+## Mouth Testing
+In this section we will test the strain gauge sensors and command the mouth to move.
+
+1. Plug the 12V power adapter into wall power. Then plug the other end into the female barrel connector to provide power to the servo motor.
+
+2. Source the workspace that contains the _ada_mouth_ ROS package. Then run the mouth driver script:    
+`rosrun ada_mouth mouth_serial.py`
