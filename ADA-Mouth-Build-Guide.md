@@ -75,9 +75,9 @@ In this section we will build a connector for power input to the motor and conne
 
 3. Using the spliced male ends, connect the black wire of the barrel connector to the brown wire of the servo AND to one of the GND pins of the Arduino UNO. Connect the red wire of barrel connector to the red wire of the servo. Use a (preferably orange) male-to-male jumper cable to connect the orange wire of the servo to **Pin 9** on the Arduino Uno. 
 
-4. Take four (preferably red) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Use 1/16" heatshrink. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the 5V pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
+4. Take four (preferably red) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Use 1/8" heatshrink. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the 5V pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
 
-5. Take four (preferably black or brown) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Use 1/16" heatshrink. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the GND pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
+5. Take four (preferably black or brown) male-to-female jumper cables and cut each one in half. Splice four of the female ends to one of the male ends. Use 1/8" heatshrink. Note that this spliced-together cable will go from the right angle male header of each of the strain gauge boards to the GND pin on the Arduino. So you can further trim the ends of the wires prior to splicing in order ease cable management.
 
 6. Note the right angle male header and the large, mostly-silver capacitor (it might say something like 'CK 220 10V' on top) on the strain gauge board. We are interested in the male header pin that is the closest to this capacitor (alternatively, the pins are labelled below the board and we are interested in the one that is labeled 'GND'). For each strain gauge board, connect this pin to one of the female ends of the (preferably black or brown) cable created in step 5. Connect the male end of this cable to one of the GND pins of the Arduino Uno.
 
@@ -106,3 +106,33 @@ In this section we will couple the lower mandible of the typodont to the servo m
 7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.
 
 8. Connect the other end of the 3D printed link with the 3D printed plate protruding out of the bottom of the bottom typodont mandible by lining up their holes and pushing a dowel pin through.
+
+___
+## Mouth Sensorization
+
+In this section we will mount strain gauges to the top, bottom, and sides of the mouth cavity.
+
+1. De-solder the strain gauge wires from each of the strain gauge boards. Do NOT attempt to remove the wires from the strain gauge itself, as this will most likely cause the strain gauge to melt. Note that when we eventually re-solder these wires to the strain gauge board, it won't matter which wire went into which hole (although each hole should have exactly one wire in it).
+
+2. For each strain gauge, splice each strain gauge wire to a **X**" long piece of 30 gauge stranded electrical wire. Use 1/16" heatshrink.
+
+3. Carefully remove the foam from four of the foam brushes.
+
+4. Carefully insert each strain gauge into a piece of foam through the existing opening.
+
+5. For each piece of foam, put a sandwich of two pieces of velcro on the outer surface such that one piece of velcro's adhesive is attached to the foam and the other's adhesive faces outwards unattached. Take two of these foams and place each one inside of a tiny bag such that the unused adhesive side attaches to the inside of the bag. These two pieces of foam will serve as the top and bottom sensors of the mouth. The other two will serve as the side sensors of the mouth. Remove any labels or stickers from the tiny bags and then place another piece of velcro on the outer surface such that they are compatible with the velcro already on the top and bottom of the mouth cavity. Seal the zip-lock on the bags as much as possible.
+
+6. For each pair of strain gauge wires, loosely twist their ends together. This will help us later identify which wires form a pair before re-soldering them into the strain gauge boards.
+
+7. Feed the strain gauge wires for the top and bottom strain gauge sensors through the back of the mouth covering back towards the strain gauge boards. Gently pull the wire through until the bagged foam is in place at the top/bottom of the mouth cavity. Press them against the pieces of velcro inside of the mouth cavity to secure them in place.
+
+8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers. Orient the foam such that the unused velcro adhesive will press against the **outer** mouth covering. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.
+
+9. For each pair of strain gauge wires, untwist them and trim off any excess wire before re-soldering them into a pair of holes on one of the strain gauge boards. Note that strain gauges are essentially resistors so they do not have a polarity. 
+* The left mouth sensor wires should go in the x strain gauge board.
+* The right mouth sensor wires should go in the x strain gauge board.
+* The top mouth sensor wires should go in the x strain gauge board.
+* The bottom mouth sensor wires should go in the x strain gauge board.
+
+___
+## Software Setup
