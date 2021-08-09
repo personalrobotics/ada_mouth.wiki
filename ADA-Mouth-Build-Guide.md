@@ -104,7 +104,7 @@ _Black wires go to GND. Red wires go to VCC. Blue wires connect to the boards' o
 6. Here we are interested in the middle pin of the strain gauges' right angle male header (also labeled 'VCC' on the bottom of the board). For each strain gauge board, connect this pin to one of the female ends of the (preferably red) cable create in step 4. Connect the male end of this cable to the 5V pin of the Arduino Uno.
 
 7. Here we are interested in the pin of the strain gauges' right angle male header that is farthest away from the capacitor mentioned in step 6 (also labeled 'Out' on the bottom of the board). For the strain gauge board closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A0** pin. For the stain gauge board 2nd closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A1** pin. Then 3rd closest's pin should be connected to **A2**, and 4th closest's pin should be connected to **A3**.    
-[[/images/arduino_wiring.png|width=300px]]    
+[[/images/arduino_wiring.png|width=480px]]    
 _Blue wires go to A0-A3. Black wires from the strain gauge boards and servo go to GND. Red wire from the strain gauges goes to 5V. Orange wire from the servo goes to pin 9._ 
 
 8. After double checking that all of the wires are going to the correct pins, you can (optionally) use hot glue to reinforce any of the jumper wire connections. 
@@ -115,20 +115,29 @@ In this section we will couple the lower mandible of the typodont to the servo m
 
 1. Attach the typodont mounting pole to the edge of a table or other rigid surface using the clamp at the base. Orient the pole so that it points towards the ceiling. 
 
-2. Orient the circuitry mount so that the motor is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.
+2. Orient the circuitry mount so that the motor is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.    
+[[/images/circuitry_mount_pole.png|width=300px]]    
+_The circuitry mount has been slipped onto the pole._ 
 
 3. Slip a M3 hex nut into the inlet near the top of the circuitry mount's pole hole. Insert an M3 screw to secure the circuitry mount to the pole. **The top of the circuitry mount's pole hole should be approximately 11.15cm from the top of the pole.**
 
-4. Slip a M3 hex nut into the inlet near the bottom of the circuitry mount's pole hole. Insert an M3 screw to further secure the circuitry mount to the pole.
+4. Slip a M3 hex nut into the inlet near the bottom of the circuitry mount's pole hole. Insert an M3 screw to further secure the circuitry mount to the pole.    
+[[/images/pole_mounted.png|width=300px]]    
+_Screws pressing against the pole secure the circuitry mount in place._ 
 
-5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws the mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.
+5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws that mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.    
+[[/images/typodont_mounted_pole.png|width=300px]]    
+_The typodont is mounted on the pole._
 
 6. Optionally, use a sharpie/marker to mark the pole at the points where it comes out of the top and bottom of the circuitry mount's pole hole, and at the points where it comes out of the top and bottom of the typodont's pole mount hole. This is useful in case you ever have to remount the circuitry mount and/or typodont.
 
 7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.
+[[/images/servo_extension.png|width=300px]]    
+_The 3D printed link is mounted to the end of the servo arm._  
 
 8. Connect the other end of the 3D printed link with the 3D printed plate protruding out of the bottom of the bottom typodont mandible by lining up their holes and pushing a dowel pin through.
-
+[[/images/passive_joint.png|width=300px]]
+_The lower mandible is now coupled to the servo through a passive joint._  
 ___
 ## Mouth Sensorization
 
