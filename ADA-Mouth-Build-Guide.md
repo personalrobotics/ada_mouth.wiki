@@ -83,7 +83,9 @@ In this section we will build a connector for power input to the motor and conne
 
 6. Here we are interested in the middle pin of the strain gauges' right angle male header (also labeled 'VCC' on the bottom of the board). For each strain gauge board, connect this pin to one of the female ends of the (preferably red) cable create in step 3. Connect the male end of this cable to the 5V pin of the Arduino Uno.
 
-7. Here we are interested in the pin of the strain gauges' right angle male header that is farthest away from the capacitor mentioned in step 5 (also labeled 'Out' on the bottom of the board). For the strain gauge board closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A0** pin. For the stain gauge board 2nd closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A1** pin. Then 3rd closest's pin should be connected to **A2**, and 4th closest's pin should be connected to **A3**. 
+7. Here we are interested in the pin of the strain gauges' right angle male header that is farthest away from the capacitor mentioned in step 5 (also labeled 'Out' on the bottom of the board). For the strain gauge board closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A0** pin. For the stain gauge board 2nd closest to the Arduino Uno's USB port, use a male-to-female jumper cable to connect this pin to the Arduino Uno's **A1** pin. Then 3rd closest's pin should be connected to **A2**, and 4th closest's pin should be connected to **A3**.
+
+8. After double checking that all of the wires are going to the correct pins, you can (optionally) use hot glue to reinforce any of the jumper wire connections. 
 ___
 ## Mouth Actuation
 
