@@ -64,4 +64,17 @@ In this section we will mount the servo motor, sensing circuitry, and processor.
 
 8. Repeat the previous two steps for the three remaining strain gauge PCBs.
 
+___
+## Power and Signal Wiring
+
+In this section we will build a connector for power input to the motor and connect the strain gauge PCBs and motor to the Arudino Uno.
+
+1. Take two (preferably black or brown) male-to-female jumper cables and cut off each of the female ends. Splice both of these jumper wires to the exposed black wire of the _female_to_wire_lead_barrell_connector_.
+___
+## Mouth Actuation
+
+In this section we will couple the lower mandible of the typodont to the servo motor.
+
+1. 
+
 [here](https://youtu.be/r7GlDBge_WU?t=321)
