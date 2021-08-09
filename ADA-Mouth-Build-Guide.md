@@ -158,3 +158,12 @@ In this section we will test the strain gauge sensors and command the mouth to m
 
 2. Source the workspace that contains the _ada_mouth_ ROS package. Then run the mouth driver script:    
 `rosrun ada_mouth mouth_serial.py`
+
+3. In a separate terminal, use the following command to view the sensor gauge values:    
+`rostopic echo /mouth_contact'
+
+4. The sensor gauge values should change if you press on the pieces of foam that encase the sensors. Also, you can adjust the baseline values of the strain gauges by twisting the blue potentiometer on the strain gauge boards with a flat head screw driver if desired.
+
+5. The _mouth_client.py_ script sends a position command to the mouth. It can be run using the following terminal command:    
+`rosrun ada_mouth mouth_client.py`    
+You can adjust the command that is sent to the mouth by changing the _CMD_TARGET_ variable near the top of the script.
