@@ -133,7 +133,7 @@ _The typodont is mounted on the pole._
 
 6. Optionally, use a sharpie/marker to mark the pole at the points where it comes out of the top and bottom of the circuitry mount's pole hole, and at the points where it comes out of the top and bottom of the typodont's pole mount hole. This is useful in case you ever have to remount the circuitry mount and/or typodont.
 
-7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.    
+7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link.stl_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.    
 [[/images/servo_extension.png|width=300px]]    
 _The 3D printed link is mounted to the end of the servo arm._  
 
