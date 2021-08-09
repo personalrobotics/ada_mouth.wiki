@@ -99,6 +99,10 @@ In this section we will couple the lower mandible of the typodont to the servo m
 
 4. Slip a M3 hex nut into the inlet near the bottom of the circuitry mount's pole hole. Insert an M3 screw to further secure the circuitry mount to the pole.
 
-5. Optionally, use a sharpie/marker to mark the pole at the points where it comes out of the top and bottom of the circuitry mount's pole hole. This is useful in case you ever have to remount the circuitry mount.
+5. Slip the typodont onto the typodont mounting pole. Orient the typodont so that its mounting screw is aligned with the screws the mount the circuitry mount to the pole. Twist the typodont's mounting screw so that the typodont is secured in place. The top of the typodont's pole mounting hole should be approximately 7mm from the top of the pole.
 
-**Mouth-pole 7mm**
+6. Optionally, use a sharpie/marker to mark the pole at the points where it comes out of the top and bottom of the circuitry mount's pole hole, and at the points where it comes out of the top and bottom of the typodont's pole mount hole. This is useful in case you ever have to remount the circuitry mount and/or typodont.
+
+7. Insert an M3 hex nut into the hex shaped inset of the 3D printed link (_mouth_servo_link_). Orient the link so that the inserted hex nut is pressed against the most distal mounting hole of the servo arm. Insert a M3 screw on the side of the link opposite of the hex nut in order to secure the link to the servo arm.
+
+8. Connect the other end of the 3D printed link with the 3D printed plate protruding out of the bottom of the bottom typodont mandible by lining up their holes and pushing a dowel pin through.
