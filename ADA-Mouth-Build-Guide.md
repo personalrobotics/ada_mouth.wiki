@@ -91,4 +91,10 @@ ___
 
 In this section we will couple the lower mandible of the typodont to the servo motor.
 
-1. 
+1. Attach the typodont mounting pole to the edge of a table or other rigid surface using the clamp at the base. Orient the pole so that it points towards the ceiling. 
+
+2. Orient the circuitry mount so that the motor is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.
+
+3. Slip a M3 hex nut into the inlet near the top of the mounting circuitry's pole hole. Use an M3 screw to secure the mounting circuitry to the pole. **The top of the mounting circuitry's pole hole should be approximately 11.15cm from the top of the pole.**
+
+4. Slip a M3 hex nut into the inlet near the bottom of the mounting circuitry's pole hole. Use an M3 screw to further secure the mounting circuitry to the pole.
