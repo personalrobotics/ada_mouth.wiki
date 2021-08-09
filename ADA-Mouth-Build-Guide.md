@@ -112,7 +112,7 @@ ___
 
 In this section we will mount strain gauges to the top, bottom, and sides of the mouth cavity.
 
-1. De-solder the strain gauge wires from each of the strain gauge boards. Do NOT attempt to remove the wires from the strain gauge itself, as this will most likely cause the strain gauge to melt. Note that when we eventually re-solder these wires to the strain gauge board, it won't matter which wire went into which hole (although each hole should have exactly one wire in it).
+1. De-solder the strain gauge wires from each of the strain gauge boards. Do NOT attempt to remove the wires from the strain gauge itself, as this will most likely cause the strain gauge to melt. Note that when we eventually re-solder these wires to the strain gauge board, it won't matter which wire went into which hole because strain gauges do not have polarity (although each hole should have exactly one wire in it).
 
 2. For each strain gauge, splice each strain gauge wire to a **X**" long piece of 30 gauge stranded electrical wire. Use 1/16" heatshrink.
 
@@ -126,7 +126,7 @@ In this section we will mount strain gauges to the top, bottom, and sides of the
 
 7. Feed the strain gauge wires for the top and bottom strain gauge sensors through the back of the mouth covering back towards the strain gauge boards. Gently pull the wire through until the bagged foam is in place at the top/bottom of the mouth cavity. Press them against the pieces of velcro inside of the mouth cavity to secure them in place.
 
-8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers. Orient the foam such that the unused velcro adhesive will press against the **outer** mouth covering. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.
+8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers and out the back of the mouth covering. Orient the foam such that the unused velcro adhesive will press against the inside of the **outer mouth covering**. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.
 
 9. For each pair of strain gauge wires, untwist them and trim off any excess wire before re-soldering them into a pair of holes on one of the strain gauge boards. Note that strain gauges are essentially resistors so they do not have a polarity. 
 * The left mouth sensor wires should go in the x strain gauge board.
