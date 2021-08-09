@@ -196,7 +196,7 @@ ___
 ## Mouth Testing
 In this section we will test the strain gauge sensors and command the mouth to move.
 
-1. Optionally, we can first mount the **ADA Mouth** to the wheelchair. First mount the 3D printed base (_mouth_base_mount_.stl) to the adjustable attachment located near the headrest of the wheelchair. Then detach the mouth's mounting pole clamp from the table and re-clamp it to the 3D printed base. Adjust the joints of the wheelchair's adjustable attachment and the mounting pole to orient the mouth as desired.    
+1. Optionally, we can first mount the **ADA Mouth** to the wheelchair. First mount the 3D printed base (_mouth_base_mount_.stl) to the adjustable attachment located near the headrest of the wheelchair using two M5 hex nuts and two M5 screws. Then detach the mouth's mounting pole clamp from the table and re-clamp it to the 3D printed base. Adjust the joints of the wheelchair's adjustable attachment and the mounting pole to orient the mouth as desired.    
 [[/images/base_mount.png|width=300px]]      
 _The 3D printed base mount connected to the wheelchair attachment._
 
