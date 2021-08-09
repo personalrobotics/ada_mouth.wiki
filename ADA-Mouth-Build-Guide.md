@@ -80,7 +80,7 @@ _The Arduino Uno is mounted. Ignore the wires coming out of the Arduino for now.
 
 8. Repeat the previous two steps for the three remaining strain gauge PCBs.    
 [[/images/strain_gauge_mounted.png|width=300px]]    
-_The four strain gauges are mounted. Ignore the wires coming out of the board for now._ 
+_The four strain gauges are mounted. Ignore the wires coming out of the boards for now._ 
 
 ___
 ## Power and Signal Wiring
