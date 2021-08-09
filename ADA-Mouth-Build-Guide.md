@@ -100,3 +100,5 @@ In this section we will couple the lower mandible of the typodont to the servo m
 4. Slip a M3 hex nut into the inlet near the bottom of the circuitry mount's pole hole. Insert an M3 screw to further secure the circuitry mount to the pole.
 
 5. Optionally, use a sharpie/marker to mark the pole at the points where it comes out of the top and bottom of the circuitry mount's pole hole. This is useful in case you ever have to remount the circuitry mount.
+
+**Mouth-pole 7mm**
