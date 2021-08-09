@@ -114,7 +114,7 @@ In this section we will mount strain gauges to the top, bottom, and sides of the
 
 1. De-solder the strain gauge wires from each of the strain gauge boards. Do NOT attempt to remove the wires from the strain gauge itself, as this will most likely cause the strain gauge to melt. Note that when we eventually re-solder these wires to the strain gauge board, it won't matter which wire went into which hole because strain gauges do not have polarity (although each hole should have exactly one wire in it).
 
-2. For each strain gauge, splice each strain gauge wire to a **X**" long piece of 30 gauge stranded electrical wire. Use 1/16" heatshrink.
+2. For each strain gauge, splice each strain gauge wire to a 30cm long piece of 30 gauge stranded electrical wire. Use 1/16" heatshrink.
 
 3. Carefully remove the foam from four of the foam brushes.
 
@@ -129,10 +129,16 @@ In this section we will mount strain gauges to the top, bottom, and sides of the
 8. Fold approximately 1cm of the outer mouth covering back over itself. Feed the strain gauge wires for the side strain gauge sensors along the left and right sides of the mouth **between** the two mouth covers and out the back of the mouth covering. Orient the foam such that the unused velcro adhesive will press against the inside of the **outer mouth covering**. Gently pull the strain gauge wires through until the foam is positioned such that it will not protrude out of the mouth covering when it is in its usual position. Once the velcro has been adhered (i.e. the side sensors are mounted), unfold the outer covering back to its usual position.
 
 9. For each pair of strain gauge wires, untwist them and trim off any excess wire before re-soldering them into a pair of holes on one of the strain gauge boards. Note that strain gauges are essentially resistors so they do not have a polarity. 
-* The left mouth sensor wires should go in the x strain gauge board.
-* The right mouth sensor wires should go in the x strain gauge board.
-* The top mouth sensor wires should go in the x strain gauge board.
-* The bottom mouth sensor wires should go in the x strain gauge board.
+* The left mouth sensor wires should go in the 2nd lowest strain gauge board.
+* The right mouth sensor wires should go in the lowest strain gauge board.
+* The top mouth sensor wires should go in the highest strain gauge board.
+* The bottom mouth sensor wires should go in the 2nd highest strain gauge board.
 
 ___
 ## Software Setup
+
+In this section we will setup the Arduino programming environment and install _ada_mouth_ ROS package.
+
+1. If your computer is not already setup to program the Arduino Uno, follow this [guide](https://www.arduino.cc/en/Guide/ArduinoUno).
+
+2. 
