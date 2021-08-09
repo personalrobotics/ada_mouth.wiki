@@ -38,11 +38,16 @@ In this section we will assemble the mouth. This includes preparing the mouth fo
 _The 3D printed plate is attached to the bottom mandible._
 
 3. Make a horizontal slit of approximately 1 inch length in the center of the back of both mouth covers. This slit will eventually be used to allow sensor wires to pass into the mouth (more details in later steps).    
-[[/images/cover_wire_slit.png|width=300px]]
+[[/images/cover_wire_slit.png|width=300px]]    
+_A horizontal slit will later allow wires to pass through the mouth._
 
-4. Place a roughly 3/4" by 1" patch of velcro on both the floor and roof of the inner mouth.
+4. Place a roughly 3/4" by 1" patch of velcro on both the floor and roof of the inner mouth.    
+[[/images/cavity_velcro.png|width=300px]]    
+_A patch of velcro placed on floor of the mouth._
 
-5. Unscrew the upper and lower mandibles of the typodont from the hinge joint. Place the mandibles inside one of the mouth covers. Then place the unused mouth cover over the used one so that the mandibles are now covered by two mouth covers. Re-attach the now covered mandibles to the hinge joint. Make sure that the upper mandible is above the lower mandible when re-attaching. If the original screws are not long enough, use the longer screws that came with the typodont. If it is difficult to line up the screw holes of the hinge, covers, and typodont manibles, one can thread a rigid piece of wire through a set of holes that need to be lined up. Once the holes are lined up, hold everything in place, remove the wire, and put in the screw. After inserting the screws, adjust the mouth covers as necessary to best cover the typodont.
+5. Unscrew the upper and lower mandibles of the typodont from the hinge joint. Place the mandibles inside one of the mouth covers. Then place the unused mouth cover over the used one so that the mandibles are now covered by two mouth covers. Re-attach the now covered mandibles to the hinge joint. Make sure that the upper mandible is above the lower mandible when re-attaching. If the original screws are not long enough, use the longer screws that came with the typodont. If it is difficult to line up the screw holes of the hinge, covers, and typodont manibles, one can thread a rigid piece of wire through a set of holes that need to be lined up. Once the holes are lined up, hold everything in place, remove the wire, and put in the screw. After inserting the screws, adjust the mouth covers as necessary to best cover the typodont.    
+[[/images/mouth_covers.png|width=300px]]    
+_Both mouth covers have been placed over the typodont. Ignore the dark spot in the cheek for now._
 
 6. Cut a slit in the bottom mandible mouth covering so that the 3D printed plate (_mouth_joint.stl_) can protrude out of the covering. The slit should be large enough such that the printed plate's circular ring fully protrudes out from the covering.
 
