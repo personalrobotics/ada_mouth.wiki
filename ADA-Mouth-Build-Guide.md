@@ -35,7 +35,7 @@ In this section we will assemble the mouth. This includes preparing the mouth fo
 
 1. Remove the two screws that attach the angular metallic plate to the bottom of the lower mandible of the typodont.
 
-2. Replace the metallic plate with the 3D printed plate (_mouth_joint.stl_) and use the original screws to mount it in place.
+2. Replace the metallic plate with the 3D printed plate (_mouth_joint.stl_) and use the original screws to mount it in place.    
 [[/images/bottom_mandible_joint.png|width=300px]]    
 _The 3D printed plate is attached to the bottom mandible._
 
@@ -117,7 +117,7 @@ In this section we will couple the lower mandible of the typodont to the servo m
 
 1. Attach the typodont mounting pole to the edge of a table or other rigid surface using the clamp at the base. Orient the pole so that it points towards the ceiling. 
 
-2. Orient the circuitry mount so that the motor is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.    
+2. Orient the circuitry mount so that the servo motor arm is closer to the ground. Slip the circuitry mount onto the typodont mounting pole.    
 [[/images/circuitry_mount_pole.png|width=300px]]    
 _The circuitry mount has been slipped onto the pole._ 
 
